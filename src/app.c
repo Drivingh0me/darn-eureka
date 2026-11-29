@@ -64,7 +64,6 @@ static int parse_args(int argc, char **argv, ArgParse *args)
     int x = 0;
 
     if (argc <= 1) {
-        /* If no args, run interpreter */
         args->flag[0] = 4;
         args->flag[1] = 0;
         return 0;
@@ -166,7 +165,7 @@ int run_app(int argc, char **argv, GameInfo* info, char* message)
     ArgParse args;
 
     status = parse_args(argc, argv, &args);
-    /* Return early if --version, --help, or invalid arg */
+    /* Returns early if --version, --help, or invalid arg */
     if (status) {
         return 0;
     }
