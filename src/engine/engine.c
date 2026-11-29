@@ -6,6 +6,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
+#include <stdbool.h>
 
 /* Custom OpenGL relevant header */
 #include "engine.h"
@@ -55,6 +56,8 @@ int run_engine()
 
     /* Render loop */
     while (!glfwWindowShouldClose(window)) {
+        glClearColor(0.2f, 0.3f, 0.3f, 1.0f);
+        glClear(GL_COLOR_BUFFER_BIT);
         processInput(window);
 
         glfwSwapBuffers(window);
@@ -65,3 +68,5 @@ int run_engine()
 
     return 0;
 }
+
+/* Hello triangle: Hello triangle */
